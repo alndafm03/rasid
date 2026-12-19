@@ -37,7 +37,7 @@ flowchart LR
 After setup, keep the development server running and use a second terminal:
 
 ```bash
-curl -sS -o /dev/null -w '%{http_code}\\n' http://127.0.0.1:8000/
+curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:8000/
 php artisan test --filter=ExampleTest
 ```
 
